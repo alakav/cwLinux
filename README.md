@@ -1,1 +1,1 @@
-# cwLinux
+# cwLinuxinfo about this project
